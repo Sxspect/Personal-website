@@ -2,18 +2,18 @@ export function ContactSection() {
   const links = [
     {
       label: "Email",
-      href: "mailto:contact@struleadumitru.com",
-      display: "contact@struleadumitru.com"
+      href: "mailto:struleadimusor@gmail.com",
+      display: "struleadimusor@gmail.com"
     },
     {
-      label: "GitHub",
-      href: "https://github.com/struleadumitru",
-      display: "github.com/struleadumitru"
+      label: "Instagram",
+      href: "https://www.instagram.com/xo_dxma/",
+      display: "@xo_dxma"
     },
     {
-      label: "Discord",
-      href: "https://discord.com/users/struleadumitru",
-      display: "@struleadumitru"
+      label: "X",
+      href: "https://x.com/Sxspect1",
+      display: "@Sxspect1"
     }
   ]
 
