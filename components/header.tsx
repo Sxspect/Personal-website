@@ -28,7 +28,7 @@ export function Header() {
           SD
         </a>
         <nav aria-label="Main navigation">
-          <ul className="flex items-center gap-6 md:gap-8 text-sm">
+          <ul className="flex items-center gap-6 md:gap-8 text-sm font-medium tracking-wide">
             <li>
               <a
                 href="#now"
