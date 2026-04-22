@@ -22,7 +22,7 @@ export function Header() {
       <div className="flex items-center justify-between px-6 md:px-12 lg:px-24 py-4">
         <a
           href="#"
-          className="text-xl font-bold text-foreground hover:text-muted-foreground transition-colors"
+          className="text-xl font-bold text-accent-blue hover:text-accent-blue/80 transition-colors"
           aria-label="Home"
         >
           SD
@@ -32,7 +32,7 @@ export function Header() {
             <li>
               <a
                 href="#now"
-                className="text-muted-foreground hover:text-foreground transition-colors"
+                className="text-muted-foreground hover:text-accent-blue transition-colors"
               >
                 Now
               </a>
@@ -40,7 +40,7 @@ export function Header() {
             <li>
               <a
                 href="#projects"
-                className="text-muted-foreground hover:text-foreground transition-colors"
+                className="text-muted-foreground hover:text-accent-blue transition-colors"
               >
                 Projects
               </a>
@@ -48,7 +48,7 @@ export function Header() {
             <li>
               <a
                 href="#faq"
-                className="text-muted-foreground hover:text-foreground transition-colors"
+                className="text-muted-foreground hover:text-accent-blue transition-colors"
               >
                 FAQ
               </a>
@@ -56,7 +56,7 @@ export function Header() {
             <li>
               <a
                 href="#contact"
-                className="text-muted-foreground hover:text-foreground transition-colors"
+                className="text-muted-foreground hover:text-accent-blue transition-colors"
               >
                 Contact
               </a>

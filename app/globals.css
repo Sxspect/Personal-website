@@ -24,6 +24,7 @@
   --input: #222222;
   --ring: #555555;
   --radius: 0.25rem;
+  --accent-blue: #4a9eff;
 }
 
 @theme inline {
@@ -48,6 +49,7 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-accent-blue: var(--accent-blue);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
