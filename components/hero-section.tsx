@@ -2,7 +2,7 @@ export function HeroSection() {
   return (
     <section className="min-h-screen flex flex-col justify-center px-6 md:px-12 lg:px-24 py-24">
       <div className="max-w-4xl">
-        <p className="text-accent-blue text-sm mb-4 tracking-wider uppercase">
+        <p className="text-[#4a9eff] text-sm mb-4 tracking-wider uppercase">
           Backend Infrastructure & Revenue Optimization
         </p>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-8 text-balance">
