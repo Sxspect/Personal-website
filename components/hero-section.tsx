@@ -11,11 +11,26 @@ export function HeroSection() {
         <p className="text-xl md:text-2xl text-foreground/90 leading-relaxed max-w-2xl mb-12 text-pretty">
           I fix revenue leaks and automate backend operations using custom Discord infrastructure.
         </p>
-        <div className="flex items-center gap-6 text-sm text-muted-foreground">
+        <div className="flex items-center gap-6 text-sm text-muted-foreground mb-16">
           <span>17 y/o</span>
           <span className="w-1 h-1 bg-muted-foreground rounded-full" aria-hidden="true" />
           <span>Balti, Moldova</span>
         </div>
+        <a
+          href="#now"
+          className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors group"
+        >
+          <span>See what I&apos;m working on</span>
+          <svg
+            className="w-4 h-4 transition-transform group-hover:translate-y-0.5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
       </div>
     </section>
   )
