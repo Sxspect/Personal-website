@@ -32,7 +32,7 @@ export function Header() {
             <li>
               <a
                 href="#now"
-                className="text-muted-foreground hover:text-[#4a9eff] transition-colors"
+                className="text-[#4a9eff] hover:text-[#4a9eff]/70 transition-colors"
               >
                 Now
               </a>
@@ -40,7 +40,7 @@ export function Header() {
             <li>
               <a
                 href="#projects"
-                className="text-muted-foreground hover:text-[#4a9eff] transition-colors"
+                className="text-[#4a9eff] hover:text-[#4a9eff]/70 transition-colors"
               >
                 Projects
               </a>
@@ -48,7 +48,7 @@ export function Header() {
             <li>
               <a
                 href="#faq"
-                className="text-muted-foreground hover:text-[#4a9eff] transition-colors"
+                className="text-[#4a9eff] hover:text-[#4a9eff]/70 transition-colors"
               >
                 FAQ
               </a>
@@ -56,7 +56,7 @@ export function Header() {
             <li>
               <a
                 href="#contact"
-                className="text-muted-foreground hover:text-[#4a9eff] transition-colors"
+                className="text-[#4a9eff] hover:text-[#4a9eff]/70 transition-colors"
               >
                 Contact
               </a>
