@@ -1,11 +1,6 @@
 export function ContactSection() {
   const links = [
     {
-      label: "Email",
-      href: "mailto:struleadimusor@gmail.com",
-      display: "struleadimusor@gmail.com"
-    },
-    {
       label: "Instagram",
       href: "https://www.instagram.com/xo_dxma/",
       display: "@xo_dxma"
@@ -27,12 +22,16 @@ export function ContactSection() {
           Interested in working together? Let&apos;s talk about fixing your revenue leaks.
         </p>
         <ul className="space-y-4">
+          <li className="inline-flex items-center gap-4 text-foreground">
+            <span className="text-muted-foreground text-sm w-16">Email</span>
+            <span>struleadimusor@gmail.com</span>
+          </li>
           {links.map((link, index) => (
             <li key={index}>
               <a
                 href={link.href}
-                target={link.href.startsWith("mailto") ? undefined : "_blank"}
-                rel={link.href.startsWith("mailto") ? undefined : "noopener noreferrer"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center gap-4 text-foreground hover:text-foreground/80 transition-colors"
               >
                 <span className="text-muted-foreground text-sm w-16">{link.label}</span>
