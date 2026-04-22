@@ -17,14 +17,6 @@ export function HeroSection() {
           <span>Balti, Moldova</span>
         </div>
       </div>
-      <nav className="absolute bottom-12 left-6 md:left-12 lg:left-24" aria-label="Page navigation">
-        <ul className="flex flex-col gap-2 text-sm text-muted-foreground">
-          <li><a href="#now" className="hover:text-foreground transition-colors">Now</a></li>
-          <li><a href="#projects" className="hover:text-foreground transition-colors">Projects</a></li>
-          <li><a href="#faq" className="hover:text-foreground transition-colors">FAQ</a></li>
-          <li><a href="#contact" className="hover:text-foreground transition-colors">Contact</a></li>
-        </ul>
-      </nav>
     </section>
   )
 }

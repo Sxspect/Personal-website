@@ -28,7 +28,15 @@ export function Header() {
           SD
         </a>
         <nav aria-label="Main navigation">
-          <ul className="flex items-center gap-8 text-sm">
+          <ul className="flex items-center gap-6 md:gap-8 text-sm">
+            <li>
+              <a
+                href="#now"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                Now
+              </a>
+            </li>
             <li>
               <a
                 href="#projects"
@@ -43,6 +51,14 @@ export function Header() {
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >
                 FAQ
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                Contact
               </a>
             </li>
           </ul>
